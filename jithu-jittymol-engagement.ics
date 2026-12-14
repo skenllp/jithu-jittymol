@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jithu and Jittymol//Engagement Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:engagement-20270107@jithu-jittymol
+DTSTAMP:20261214T110000Z
+DTSTART:20270107T060000Z
+DTEND:20270107T080000Z
+SUMMARY:Jithu & Jittymol — Engagement Ceremony
+LOCATION:St. Thomas Church\, Karikkottakary
+DESCRIPTION:Together with their families\, Jithu Jose and Jittymol Varghese joyfully invite you to celebrate their engagement. Reception at St. Thomas Parish Hall.
+URL:https://jithu-jittymol.vercel.app/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Engagement Ceremony tomorrow at 11:30 AM
+END:VALARM
+END:VEVENT
+END:VCALENDAR
