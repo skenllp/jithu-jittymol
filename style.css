@@ -1513,3 +1513,54 @@ p, h1, h2, h3 { margin: 0; }
 @media (min-width: 481px) {
   .frame--featured { width: min(100%, 360px); }
 }
+
+
+/* ==========================================================
+   MOBILE TYPE PASS — larger minimum sizes, balanced wrapping
+   (the invitation column is max 480px, so these also hold on desktop)
+   ========================================================== */
+
+.hero-content { padding-inline: 17cqw; }
+
+.hero .verse-text   { font-size: clamp(.78rem, 3.4cqw, .92rem); line-height: 1.5; }
+.hero .verse-cite   { font-size: clamp(.55rem, 2.1cqw, .62rem); letter-spacing: .2em; margin-top: .35rem; }
+.hero .text         { font-size: clamp(.84rem, 3.7cqw, 1rem); line-height: 1.5; }
+.hero .parents      { font-size: clamp(.88rem, 4cqw, 1.08rem); }
+.hero .parents--bride { font-size: clamp(.86rem, 3.9cqw, 1.05rem); }
+.hero .address      { font-size: clamp(.8rem, 3.5cqw, .95rem); }
+.hero .names        { font-size: clamp(1.9rem, 9.8cqw, 3rem); }
+.hero-quote-text    { font-size: clamp(1.1rem, 5.3cqw, 1.45rem); }
+.hero-quote-sub     { font-size: clamp(.52rem, 2.1cqw, .6rem); letter-spacing: .14em; line-height: 1.6; text-wrap: balance; }
+
+/* Date + countdown */
+.label              { font-size: clamp(.72rem, 3.1cqw, .82rem); }
+.label--lg          { font-size: clamp(.82rem, 3.6cqw, .95rem); }
+.cd-label           { font-size: clamp(.58rem, 2.6cqw, .68rem); letter-spacing: .1em; text-indent: .1em; }
+
+/* Buttons: readable size, tighter tracking so the labels never wrap */
+.btn                { font-size: clamp(.72rem, 3.1cqw, .82rem); letter-spacing: .18em; text-align: center; }
+
+/* Venues */
+.venue-name         { font-size: clamp(1.25rem, 5.8cqw, 1.7rem); }
+.venue .address     { font-size: clamp(1rem, 4.4cqw, 1.18rem); }
+
+/* Even, centred wrapping on every block of text */
+.text, .address, .parents, .venue-when, .gallery-sub,
+.closing-note, .closing-tagline, .countdown-lead { text-wrap: balance; }
+.hero-content, .date-section, .gallery, .closing-section, .scene-content { overflow-wrap: break-word; }
+
+/* Very narrow phones (≤ 340px) */
+@container (max-width: 340px) {
+  .hero-content { padding-inline: 15cqw; }
+  .hero .names { margin-inline: -7cqw; font-size: 1.85rem; }
+  .btn { padding-inline: 1.2rem; letter-spacing: .14em; }
+  .countdown { max-width: 100%; }
+}
+
+@container (max-width: 380px) {
+  .hero-quote-sub { max-width: 26ch; margin-inline: auto; }
+}
+
+/* Venue headings stay on one line on phones */
+.venue .label--lg { letter-spacing: .2em; text-indent: .2em; white-space: nowrap; }
+@container (max-width: 340px) { .venue .label--lg { letter-spacing: .14em; text-indent: .14em; } }
